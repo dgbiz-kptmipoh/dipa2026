@@ -35,7 +35,7 @@ document.addEventListener("visibilitychange",()=>document.hidden?stopAutoSlider(
 showSlide(0);
 startAutoSlider();
 
-const countdownTarget=new Date("2026-12-08T23:59:59+08:00").getTime();
+const countdownTarget=new Date("2026-12-22T10:00:00+08:00").getTime();
 const countdownFields={
   days:document.getElementById("days"),
   hours:document.getElementById("hours"),
