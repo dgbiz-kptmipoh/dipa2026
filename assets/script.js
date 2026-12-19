@@ -1,4 +1,4 @@
-const heroSlider=document.querySelector(".hero-slider");
+/* const heroSlider=document.querySelector(".hero-slider");
 const heroSlides=Array.from(document.querySelectorAll(".hero-slide"));
 const sliderDots=Array.from(document.querySelectorAll(".slider-dot"));
 const previousSlideButton=document.querySelector(".slider-previous");
@@ -33,7 +33,7 @@ heroSlider.addEventListener("focusin",stopAutoSlider);
 heroSlider.addEventListener("focusout",startAutoSlider);
 document.addEventListener("visibilitychange",()=>document.hidden?stopAutoSlider():startAutoSlider());
 showSlide(0);
-startAutoSlider();
+startAutoSlider(); */
 
 const countdownTarget=new Date("2026-12-22T10:00:00+08:00").getTime();
 const countdownFields={
