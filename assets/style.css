@@ -359,3 +359,17 @@ footer{background:#061016;color:#cbd5e1;border-color:rgba(45,212,191,.2)}
 .theme-mascot{display:block;width:100%;height:auto;max-height:235px;object-fit:contain;filter:drop-shadow(0 15px 22px rgba(2,6,23,.4))}
 @media(max-width:900px){.theme-mascot-layout{grid-template-columns:105px minmax(0,1fr) 105px;gap:20px}.theme-mascot{max-height:195px}}
 @media(max-width:600px){.theme-mascot-layout{grid-template-columns:1fr 1fr;gap:20px 32px;margin-top:32px}.theme-mascot-layout .about-copy.theme-copy{grid-column:1/-1;grid-row:1;text-align:justify;text-justify:inter-word}.theme-mascot{width:auto;height:108px;justify-self:center}.theme-mascot:first-child{grid-column:1;grid-row:2}.theme-mascot:last-child{grid-column:2;grid-row:2}}
+
+.hero-announcement {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.hero-announcement img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
