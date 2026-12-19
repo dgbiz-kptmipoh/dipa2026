@@ -47,7 +47,7 @@ function updateCountdown(){
   const remaining=countdownTarget-Date.now();
   if(remaining<=0){
     Object.values(countdownFields).forEach(field=>field.textContent="00");
-    document.getElementById("count-status").textContent="Registration, submissions and payment are now closed.";
+    document.getElementById("count-status").textContent="The official results are now available!";
     return;
   }
   countdownFields.days.textContent=String(Math.floor(remaining/86400000)).padStart(2,"0");
