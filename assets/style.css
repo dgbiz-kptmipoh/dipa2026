@@ -373,3 +373,33 @@ footer{background:#061016;color:#cbd5e1;border-color:rgba(45,212,191,.2)}
     width: 100%;
     height: auto;
 }
+
+.youtube-poster {
+    position: relative;
+    display: block;
+    cursor: pointer;
+}
+
+.youtube-poster img {
+    width: 100%;
+    display: block;
+}
+
+.youtube-play {
+    position: absolute;
+    top: 50%;
+    left: 54%;
+    transform: translate(-50%, -50%);
+    filter: drop-shadow(0 4px 15px rgba(0, 0, 0, 0.5));
+    transition: transform 0.3s ease;
+    pointer-events: none;
+}
+
+.youtube-poster:hover .youtube-play {
+    transform: translate(-50%, -50%) scale(1.06);
+}
+
+.youtube-play svg {
+    display: block;
+}
+
